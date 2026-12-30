@@ -4,11 +4,11 @@ An AI-powered study app that turns a topic into notes, quizzes, flashcards, and 
 
 ## What it does
 
-- 📝 Generates structured notes for a topic
-- 🎯 Builds quiz questions to test understanding
-- 🔁 Creates flashcards for revision
-- 📊 Tracks accuracy, weak areas, and study streaks
-- 🔐 Supports JWT-based authentication
+-  Generates structured notes for a topic
+-  Builds quiz questions to test understanding
+-  Creates flashcards for revision
+-  Tracks accuracy, weak areas, and study streaks
+-  Supports JWT-based authentication
 
 ## Stack
 
@@ -25,10 +25,10 @@ backend/    Express API and database layer
 
 Helpful docs:
 
-- 📘 [QUICK_START.md](./QUICK_START.md)
-- 🧱 [ARCHITECTURE.md](./ARCHITECTURE.md)
-- 📚 [PROJECT_DOCUMENTATION.md](./PROJECT_DOCUMENTATION.md)
-- 🗂️ [PROJECT_SUMMARY.md](./PROJECT_SUMMARY.md)
+-  [QUICK_START.md](./QUICK_START.md)
+-  [ARCHITECTURE.md](./ARCHITECTURE.md)
+-  [PROJECT_DOCUMENTATION.md](./PROJECT_DOCUMENTATION.md)
+-  [PROJECT_SUMMARY.md](./PROJECT_SUMMARY.md)
 
 ## Local setup
 
@@ -86,9 +86,9 @@ NEXT_PUBLIC_API_URL=http://localhost:5000/api
 
 ## Behavior notes
 
-- 🤖 If OpenAI is configured and available, the app uses structured AI responses.
-- 🆓 If OpenAI fails or quota is unavailable, the app falls back to free reference-based generation.
-- ✅ User-owned content is protected with auth checks on read, update, and delete flows.
+-  If OpenAI is configured and available, the app uses structured AI responses.
+-  If OpenAI fails or quota is unavailable, the app falls back to free reference-based generation.
+-  User-owned content is protected with auth checks on read, update, and delete flows.
 
 ## Good next improvements
 
